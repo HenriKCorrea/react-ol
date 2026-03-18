@@ -1,3 +1,3 @@
-export { MapProvider, type MapProviderProps } from './MapProvider'
-export { MapView, type MapViewProps } from './MapView'
-export { MapContext, type MapContextValue } from './MapContext'
+export { RolMapProvider, type RolMapProviderProps } from './RolMapProvider'
+export { RolMap, type RolMapProps } from './RolMap'
+export { RolMapContext, type RolMapContextValue } from './RolMapContext'

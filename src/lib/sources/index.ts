@@ -1,1 +1,1 @@
-export { OSMSource, type OSMSourceProps } from './OSMSource'
+export { RolOsmSource, type RolOsmSourceProps } from './RolOsmSource'

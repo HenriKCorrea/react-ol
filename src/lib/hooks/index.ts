@@ -1,1 +1,1 @@
-export { useMap } from './useMap'
+export { useRolMap } from './useRolMap'

@@ -1,9 +1,9 @@
 import { createContext } from 'react'
 import type Map from 'ol/Map'
 
-export type MapContextValue = {
+export type RolMapContextValue = {
   map: Map | null
   setMap: (nextMap: Map | null) => void
 }
 
-export const MapContext = createContext<MapContextValue | null>(null)
+export const RolMapContext = createContext<RolMapContextValue | null>(null)

@@ -1,1 +1,1 @@
-export { TileLayer, type TileLayerProps } from './TileLayer'
+export { RolTileLayer, type RolTileLayerProps } from './RolTileLayer'
