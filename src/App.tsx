@@ -1,10 +1,16 @@
+import { RolMap, RolMapProvider } from "./lib";
+
 function App() {
   return (
-    <main>
-      <h1>react-ol</h1>
-      <p>Component library workspace is ready.</p>
-    </main>
-  )
+    <>
+      <RolMapProvider>
+        <RolMap
+          style={{ height: "100vh" }}
+          viewOptions={{ center: [0, 0], zoom: 2 }}
+        />
+      </RolMapProvider>
+    </>
+  );
 }
 
-export default App
+export default App;
